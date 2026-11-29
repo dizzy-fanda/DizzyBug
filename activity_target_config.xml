@@ -1,0 +1,54 @@
+<!-- Language: XML | File: activity_target_config.xml | Target: Android SDK -->
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#101622"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Konfigurasi Target &amp; Mode"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp" />
+
+    <EditText
+        android:id="@+id/et_nomor_target"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#00E5FF"
+        android:hint="Nomor tujuan (contoh: 6281234567890)"
+        android:inputType="phone"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#78909C" />
+
+    <Spinner
+        android:id="@+id/sp_mode_profil"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:background="#1C2536"
+        android:padding="10dp" />
+
+    <Button
+        android:id="@+id/btn_jalankan_profil"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:background="#00ACC1"
+        android:text="Simpan &amp; Terapkan"
+        android:textColor="#FFFFFF" />
+
+    <TextView
+        android:id="@+id/tv_status_log"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Status: Menunggu input"
+        android:textColor="#CFD8DC"
+        android:textSize="13sp" />
+
+</LinearLayout>
